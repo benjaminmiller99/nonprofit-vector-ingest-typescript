@@ -1,0 +1,15 @@
+{
+  "name": "nonprofit-vector-ingest-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node --experimental-strip-types src/nonprofit_ingest.ts",
+    "test": "node --experimental-strip-types src/content_decision.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "zod": "^3.24.0"
+  }
+}
